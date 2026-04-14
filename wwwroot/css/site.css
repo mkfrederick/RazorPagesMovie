@@ -1,0 +1,44 @@
+html {
+  font-size: 14px;
+}
+
+@media (min-width: 768px) {
+  html {
+    font-size: 16px;
+  }
+}
+h1
+{
+    color: midnightblue;
+    text-shadow:1px 1px gray;
+}
+h2
+{
+    color: goldenrod;
+    text-shadow: 1px 1px gray;
+}
+img
+{
+    width: 100%;
+    border-radius: 20px;
+}
+a
+{
+    color: goldenrod;
+}
+a:hover
+{
+    color: midnightblue;
+}
+.btn:focus, .btn:active:focus, .btn-link.nav-link:focus, .form-control:focus, .form-check-input:focus {
+  box-shadow: 0 0 0 0.1rem white, 0 0 0 0.25rem #258cfb;
+}
+
+html {
+  position: relative;
+  min-height: 100%;
+}
+
+body {
+  margin-bottom: 60px;
+}
